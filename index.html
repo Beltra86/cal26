@@ -29,28 +29,31 @@
   */
 
   
-  --colore1:255,165,0;
-  --colore2:0,0,0;
-  --colore3:0,128,0;
-  --colore8:48, 5, 31;
-  --colore4:255,165,0;
-  --colore5:0,0,0;
-  --colore6:255,215,0;
-  --colore7:255,51,51;
+  --colore1:255,51,51;
+  --colore2:255,215,0;
+  --colore3:255,255,255;
+  --colore8:255,215,0;
+  --colore4:255,215,0;
+  --colore5:255,51,51;
+  --colore6:255,255,255;
+  --colore7: 0,0,0;
   --coloreErrore: 111,0,255;
-  --gradient-angle: -78deg;
+  --gradient-angle: 2deg;
 }
 *{box-sizing:border-box}
 html,body{height:100%;margin:0;font-family:"Inter",system-ui,Segoe UI,Roboto,Arial;color:#fff}
 body{
   /* COLORAZIONE DELLO SFONDO */
   background: linear-gradient(var(--gradient-angle), 
-                              rgb(var(--colore2)) 25%, 
-                              rgb(var(--colore1)) 27%, 
-                              rgb(var(--colore2)) 29%, 
-                              rgb(var(--colore2)) 71%, 
-                              rgb(var(--colore1)) 73%, 
-                              rgb(var(--colore2)) 75% 
+                              rgb(var(--colore1)) 25%, 
+                              rgb(var(--colore3)) 27%, 
+                              rgb(var(--colore1)) 29%, 
+                              rgb(var(--colore1)) 48%, 
+                              rgb(var(--colore2)) 50%, 
+                              rgb(var(--colore1)) 52%, 
+                              rgb(var(--colore1)) 71%, 
+                              rgb(var(--colore3)) 73%, 
+                              rgb(var(--colore1)) 75% 
                               );
   display:flex;flex-direction:column;
 }
@@ -153,7 +156,7 @@ main.app{flex:1;display:flex;gap:16px;padding:18px}
   
 <body>
 <header>
-  <div class="brand">Ma quanto ti amo? Chissà se vedrai mai questa scritta</div>
+  <div class="brand">Ma quanto ti amo? Un eternità</div>
   <div class="controls">
     <label for="date">Seleziona data</label>
     <input id="date" type="date" />
