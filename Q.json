@@ -3751,7 +3751,7 @@
 },
 
 "2026-12-21": {
-"question": "Il nickname del limite del rapporto incrementale",
+"question": "Il nickname del limite a zero del rapporto incrementale",
 "answer": "Derivata",
 "phrase": "15:13 - ✌️✌️✌️✌️",
 "disclaimer": "Arriverò in orario oggi?",
@@ -3760,6 +3760,15 @@
 "song": "Wings are carrying me through the night"
 },
 
+"2026-12-22": {
+"question": "Membro di un partito di Potenza",
+"answer": "Esponente",
+"phrase": "15:32 - Va bene amore, adesso mi ficco in bagno apposta per guardarlo pensando a te e me sulla ringhiera",
+"disclaimer": "E' arrivato il giorno del maghetto...",
+"leftImage": "030.jpg",
+"link": "4VFYyij787F1wLIZ6hm2lk",
+"song": "Heaven smiles above me, what a gift here below"
+},
 
 
 
